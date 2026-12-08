@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://nikomp3oficialcontact-jpg.github.io/sitemap.xml
